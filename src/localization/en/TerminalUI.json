@@ -1,0 +1,19 @@
+{
+  "title": "ModTheDice Terminal",
+  "lbl_filter": "Filter:",
+  "btn_copy_sel": "Copy Sel",
+  "btn_copy_all": "Copy All",
+  "btn_clear": "Clear",
+  "btn_run": "Run",
+  "banner_ready": "ModTheDice Modern Terminal v{version} ready.",
+  "banner_shortcuts": "Shortcuts: [Tab] Autocomplete | [Right] Accept ghost | [Up/Down] Prefix history | [Ctrl+R] Reverse search | [Ctrl+C] Copy/Cancel | [Ctrl+L] Clear | [Enter] Run",
+  "banner_hint": "Type 'help' for commands. Use ';' to chain commands. Monospace + CJK/IME supported.",
+  "popup_header": "Completions ({0}/{1}) — Tab/Shift+Tab cycle, Enter/Click accept, Esc dismiss",
+  "status_bar": "History: {0} | Aliases: {1} | Font: {2} | [Ctrl+R] Search | [Tab] Complete | [Ctrl+C] Copy/Cancel",
+  "toast_copied_chars": "Copied {0} chars",
+  "toast_copied_sel": "Copied selection ({0} chars)",
+  "toast_copied_all": "Copied all ({0} chars)",
+  "toast_no_selection": "No text selected — drag mouse in output pane first.",
+  "msg_history_cleared": "Command history cleared.",
+  "msg_history_empty": "(history is empty)"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "ModTheDice ターミナル",
+  "lbl_filter": "絞込:",
+  "btn_copy_sel": "選択コピー",
+  "btn_copy_all": "全コピー",
+  "btn_clear": "消去",
+  "btn_run": "実行",
+  "banner_ready": "ModTheDice モダンターミナル v{version} 準備完了。",
+  "banner_shortcuts": "ショートカット: [Tab] 補完 | [→] 予測確定 | [↑/↓] 履歴 | [Ctrl+R] 履歴検索 | [Ctrl+C] コピー/中断 | [Ctrl+L] 消去 | [Enter] 実行",
+  "banner_hint": "'help' でコマンド一覧。';' で複数コマンド連続実行可能。等幅フォント・IME対応。",
+  "popup_header": "補完候補 ({0}/{1}) — Tab/Shift+Tab 切替、Enter/クリックで確定、Esc で閉じる",
+  "status_bar": "履歴: {0} | エイリアス: {1} | フォント: {2} | [Ctrl+R] 検索 | [Tab] 補完",
+  "toast_copied_chars": "{0} 文字をコピーしました",
+  "toast_copied_sel": "選択範囲をコピー ({0} 文字)",
+  "toast_copied_all": "すべてコピー ({0} 文字)",
+  "toast_no_selection": "テキストが選択されていません。",
+  "msg_history_cleared": "コマンド履歴を消去しました。",
+  "msg_history_empty": "(履歴は空です)"
+}

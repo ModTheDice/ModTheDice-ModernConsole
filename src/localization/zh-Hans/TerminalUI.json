@@ -1,0 +1,19 @@
+{
+  "title": "ModTheDice 终端",
+  "lbl_filter": "过滤:",
+  "btn_copy_sel": "复制选中",
+  "btn_copy_all": "复制全部",
+  "btn_clear": "清屏",
+  "btn_run": "执行",
+  "banner_ready": "ModTheDice 现代终端 v{version} 已就绪。",
+  "banner_shortcuts": "快捷键: [Tab] 智能补全 | [→] 采纳幽灵提示 | [↑/↓] 前缀历史 | [Ctrl+R] 反向搜索 | [Ctrl+C] 复制/取消 | [Ctrl+L] 清屏 | [Enter] 执行",
+  "banner_hint": "输入 'help' 查看命令；支持 ';' 串联命令，也支持中英文/日文等宽显示与中文输入法。",
+  "popup_header": "补全候选 ({0}/{1}) — Tab/Shift+Tab 切换，Enter/点击采纳，Esc 关闭",
+  "status_bar": "历史: {0} | 别名: {1} | 字体: {2} | [Ctrl+R] 搜索 | [Tab] 补全 | [Ctrl+C] 复制/取消",
+  "toast_copied_chars": "已复制 {0} 个字符",
+  "toast_copied_sel": "已复制选中文本 ({0} 字符)",
+  "toast_copied_all": "已复制全部输出 ({0} 字符)",
+  "toast_no_selection": "未选中文本 — 请先在输出区拖动鼠标划选。",
+  "msg_history_cleared": "已清空命令历史。",
+  "msg_history_empty": "(命令历史为空)"
+}

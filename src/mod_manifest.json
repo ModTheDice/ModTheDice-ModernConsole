@@ -1,0 +1,20 @@
+﻿{
+    "id":  "ModernConsole",
+    "name":  "Modern Terminal Console",
+    "author":  "ModTheDice",
+    "version":  "0.1.0",
+    "description":  "Upgrades the ModTheDice developer console with modern terminal UX: Tab/Shift+Tab smart autocomplete, inline ghost suggestions, Up/Down prefix history, Ctrl+R reverse search, selectable \u0026 copyable output, readline shortcuts (Ctrl+A/E/W/U/K/L/C/V), aliases, and Enter auto-run.",
+    "game_version":  "\u003e=1.0.0",
+    "has_dll":  true,
+    "has_bundle":  false,
+    "extra_dlls":  [
+
+                   ],
+    "affects_gameplay":  false,
+    "dependencies":  [
+                         "ModTheDice.Core"
+                     ],
+    "conflicts":  [
+
+                  ]
+}
